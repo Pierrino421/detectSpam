@@ -64,19 +64,13 @@ Nous utilisons :
 
 ## 📦 Installation
 
-### 1️⃣ Cloner le projet
+###  Cloner le projet
 
 ```bash
 git clone https://github.com/Pierrino421/detectSpam.git
-cd spam-detector
+cd detectSpam
 ```
-
-### 2️⃣ Installer les dépendances
-
-```bash
-pip install -r requirements.txt
-```
-
+### Lancer le fichier main.py et tester le modèle.
 ---
 
 ## 📄 Licence
